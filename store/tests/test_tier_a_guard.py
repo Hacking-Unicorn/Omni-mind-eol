@@ -162,7 +162,8 @@ class TestConflictsPlants(TierABase):
         minted. Asserts the flip really happened."""
         links = self.copy / "links.txt"
         lines = links.read_text().splitlines()
-        flipped = ["0 1 -1" if ln.split() == ["0", "1", "1"]
+        flipped = ["0 1 -1" if ln.split() in (["0", "1", "+1"],
+                                              ["0", "1", "1"])
                    else ln for ln in lines]
         self.assertIn("0 1 -1", flipped,
                       "the 0 1 1 edge line was not found")
