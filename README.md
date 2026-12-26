@@ -1,4 +1,4 @@
-# Omni Mind
+# Omni Mind - eol
 
 The Mind layer built on Omni. Memory and thought, unified in a single layer, where memory is not stored as data but encoded as verified Omni programs that run.
 
